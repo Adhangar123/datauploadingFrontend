@@ -1,3 +1,4 @@
+
 import React from "react";
 import { useNavigate, useLocation } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -18,7 +19,7 @@ const Navbar = () => {
 
   return (
     <header className="navbar-container">
-      {/* Logo (Home Navigation) */}
+      {/* Logo */}
       <div
         className="navbar-logo"
         onClick={() => navigate("/")}
@@ -27,8 +28,9 @@ const Navbar = () => {
         <img src="/img/logo.png" alt="Logo" />
       </div>
 
-      {/* Buttons */}
+      {/* Navbar Actions */}
       <div className="navbar-actions">
+
         {isAuthenticated && (
           <motion.button
             whileHover={{ scale: 1.05 }}
@@ -48,14 +50,26 @@ const Navbar = () => {
         >
           Help
         </motion.button>
+
         <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className={`navbar-button ${isActive("/Fileconverter") ? "active" : ""}`}
-            onClick={() => navigate("/Fileconverter")}
-          >
-            File Converter
-          </motion.button>
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          className={`navbar-button ${isActive("/Fileconverter") ? "active" : ""}`}
+          onClick={() => navigate("/Fileconverter")}
+        >
+          File Converter
+        </motion.button>
+
+        {/* Route Planner Button */}
+        <motion.button
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          className={`navbar-button ${isActive("/geo-cordinate") ? "active" : ""}`}
+          onClick={() => navigate("/geo-cordinate")}
+        >
+          Route Planner
+        </motion.button>
+
       </div>
     </header>
   );

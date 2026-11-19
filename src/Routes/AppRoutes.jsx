@@ -12,12 +12,14 @@ import DocumentUploading from "../pages/DocumentUploading";
 import WeeklyUpdate from "../pages/WeeklyUpdate";
 import LpdataVisualization from "../pages/LpdataVisualization";
 import TreeDataUpload from "../pages/TreeDatauploading";
+import GeoCordinate from "../pages/GeoCordinate";
 
 const AppRoutes = () => (
   <Routes>
     <Route path="/" element={<Dashboard />} />
     <Route path="/Help" element={<Help />} />
     <Route path="/Fileconverter" element={<Fileconverter />} />
+    <Route path="/geo-cordinate" element={<GeoCordinate />} />
     {/* Protected Routes */}
     <Route element={<ProtectedRoute />}>
       <Route path="/farmer-data" element={<Farmerdata />} />
