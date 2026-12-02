@@ -13,6 +13,7 @@ import WeeklyUpdate from "../pages/WeeklyUpdate";
 import LpdataVisualization from "../pages/LpdataVisualization";
 import TreeDataUpload from "../pages/TreeDatauploading";
 import GeoCordinate from "../pages/GeoCordinate";
+import EligibleParcelDB from "../pages/EligibleParcelDB";
 
 const AppRoutes = () => (
   <Routes>
@@ -29,6 +30,8 @@ const AppRoutes = () => (
       <Route path="/WeeklyUpdate" element={<WeeklyUpdate />} />
       <Route path="/LpdataVisualization" element={<LpdataVisualization />}/>
       <Route path="/tree-data-upload" element={<TreeDataUpload />}/>
+      <Route path="/eligible-parcel-data" element={<EligibleParcelDB />} /> {/* 👈 new */}
+
     </Route>
   </Routes>
 );

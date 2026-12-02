@@ -88,6 +88,14 @@ const Dashboard = () => {
               <h2>Active Project Status</h2>
               <p>Track and monitor weekly updates of farmer data, including recent changes, additions, and progress insights.</p>
             </div>
+            <div
+              className="dashboard-card land"
+              onClick={() => handleCardClick("/eligible-parcel-data")}
+            >
+              <div className="card-icon">🗺️</div>
+              <h2>Eligible Land Parcels</h2>
+              <p>Upload KML, verify each parcel, save to database, and view parcels on the map.</p>
+            </div>
         </div>
       </div>
 
