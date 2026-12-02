@@ -31,6 +31,16 @@ const Navbar = () => {
       {/* Navbar Actions */}
       <div className="navbar-actions">
 
+        {/* Home Button */}
+        <motion.button
+          whileHover={{ scale: 1.05 }}
+          whileTap={{ scale: 0.95 }}
+          className={`navbar-button ${isActive("/") ? "active" : ""}`}
+          onClick={() => navigate("/")}
+        >
+          Home
+        </motion.button>
+
         {isAuthenticated && (
           <motion.button
             whileHover={{ scale: 1.05 }}

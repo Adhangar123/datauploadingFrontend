@@ -322,6 +322,7 @@ const fmtTime = (ms) => (ms ? new Date(Number(ms)).toLocaleString("en-IN") : "�
 const savedPopup = (p) =>
   popupHtml(p.farmer_name, [
     ["ID", p.id],
+    ["Project code", p.project_code],
     ["Area (ha)", p.area],
     ["Village", p.village],
     ["Block", p.block],
@@ -329,11 +330,7 @@ const savedPopup = (p) =>
     ["State", p.state],
     ["Interviewer", p.interviewer_name],
     ["Model no.", p.model_no],
-    ["Project code", p.project_code],
     ["Submission ID", p.submission_id],
-    ["Submitted", fmtTime(p.submission_time)],
-    ["Created by", p.created_by],
-    ["Updated", fmtTime(p.updated_at)],
   ]);
 
 /* ───────────────────────────── component ───────────────────────────── */
@@ -613,6 +610,7 @@ export default function EligibleParcelDB() {
           f.farmer_name,
           [
             ["Row", row.n],
+            ["Project code", f.project_code || d.project_code],
             ["Area (ha)", area ? area.toFixed(4) : null],
             ["Village", f.village || d.village],
             ["Block", f.block || d.block],
@@ -622,7 +620,6 @@ export default function EligibleParcelDB() {
             ["Model no.", f.model_no || d.model_no],
             ["Project code", f.project_code || d.project_code],
             ["Submission ID", f.submission_id || `${bid}-${row.n}`],
-            ["Submitted", row.subTime ? fmtTime(row.subTime) : "Now (on save)"],
           ],
           note
         );

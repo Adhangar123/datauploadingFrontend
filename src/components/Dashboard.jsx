@@ -31,7 +31,7 @@ const Dashboard = () => {
     <div className="dashboard-wrapper">
       <div className="dashboard-content">
         <div className="dashboard-header">
-          <h1>Data Transfer Dashboard</h1>
+          <h1>Data Verification Dashboard</h1>
           <p>Upload, validate, and transfer structured project data</p>
         </div>
 
